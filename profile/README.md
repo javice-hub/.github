@@ -29,3 +29,46 @@
 - 동아리 MT 및 단체 회식
 - 정기적인 E-sport 관람
 - 주기적인 봉사활동 참여
+
+## 👥 Member (2025)
+<table>
+  <tr>
+    <td><b>Profile</b></td>
+    <td><img src="https://github.com/niraaah.png" width="100"/></td>
+    <td><img src="https://github.com/TaeYunAhn.png" width="100"/></td>
+    <td><img src="https://github.com/HaimLee-4869.png" width="100"/></td>
+    <td><img src="https://github.com/Kimyb8870.png" width="100"/></td>
+    <td><img src="https://github.com/yeeeab.png" width="100"/></td>
+    <td><img src="https://github.com/SJSJKIM03.png" width="100"/></td>
+    <td><img src="https://github.com/Yoo-SH.png" width="100"/></td>
+    <td><img src="https://github.com/qowlgur121.png" width="100"/></td>
+    <td><img src="https://github.com/rosoefox.png" width="100"/></td>
+    <td><img src="https://github.com/wlsdudwjd.png" width="100"/></td>
+  </tr>
+  <tr>
+    <td><b>Name</b></td>
+    <td>전하린</td>
+    <td>안태윤</td>
+    <td>이은정</td>
+    <td>김영봉</td>
+    <td>김예빈</td>
+    <td>김석주</td>
+    <td>유승현</td>
+    <td>배지혁</td>
+    <td>김가현</td>
+    <td>정진영</td>
+  </tr>
+  <tr>
+    <td><b>GitHub</b></td>
+    <td><a href="https://github.com/niraaah">Link</a></td>
+    <td><a href="https://github.com/TaeYunAhn">Link</a></td>
+    <td><a href="https://github.com/HaimLee-4869">Link</a></td>
+    <td><a href="https://github.com/Kimyb8870">Link</a></td>
+    <td><a href="https://github.com/yeeeab">Link</a></td>
+    <td><a href="https://github.com/SJSJKIM03">Link</a></td>
+    <td><a href="https://github.com/Yoo-SH">Link</a></td>
+    <td><a href="https://github.com/qowlgur121">Link</a></td>
+    <td><a href="https://github.com/rosoefox">Link</a></td>
+    <td><a href="https://github.com/wlsdudwjd">Link</a></td>
+  </tr>
+</table>
